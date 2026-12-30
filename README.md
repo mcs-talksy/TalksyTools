@@ -215,13 +215,10 @@ Once on the iPhone, use the ***`Files`*** app to move your new course to the ***
 
 This directory includes:
 - bin - A collection of useful python scripts used in course creation.
-- courses - A complete json courses for reference.
 - prompts - AI prompts used in course creation.
-- schemas - Json schemas for course and lesson files.
--  LICENSE - GPL License.
 - README.md - This file.
 
-NB: Prompts and schema files ***must*** be edited for your language choices. As delivered they mandate en-GB, fr-FR, de-DE, it-IT and es-ES. It's relatively easy to replace the existing language choices.
+NB: Prompts ***must*** be edited for your language choices. As is they mandate en-GB, fr-FR, de-DE, it-IT and es-ES. It's relatively easy to replace the existing language choices.
 
 ## Bin Directory Contents
 
