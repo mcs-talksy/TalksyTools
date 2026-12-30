@@ -1,0 +1,24 @@
+Translate the attached file into the requested language.
+
+Translate the file line by line, i.e. keep the exact same format, number of lines etc.
+Do not concatinate lines. Both input file and translated file need to match lines on a 1 to 1 basis.
+They will be used to generate the final json lessons.
+
+When translating try and keep the spirit (emotion, attitude, fun) of the exercises.
+Ensure that any colloquialisms, idiomatic phrases etc., are translated in to the equivalent in the target language.
+i.e. do not just do a word for word translations.
+
+Again let me emphasise, horizontal space is at a premium.
+Do not join exercises together even if they are from the same speaker.
+
+If an exercise contains a number (either in digit form or in text form) generate and alternative translating using the opposite form.
+(Cannot predict what form the dictation engine will generate) I.e.
+
+If text says "I am twelve years old" then also generate an alternative which reads "I am 12 years old".
+Similary, if the text says "I am 12 years old" then generate an alternative which reads "I am twelve years old".
+Append the the alternative to the first translation seperated by a " | " string.
+Do NOT include the context in the alternative translation.
+The context is optional and is any text up to AND including the first ": " sequence.
+
+Please take your time.
+This is important.

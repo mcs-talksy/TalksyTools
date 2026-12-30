@@ -1,0 +1,33 @@
+Generate a vocabulary for the attached course.
+
+The supported languages are: English (en-GB), French (fr-FR), German (de-DE), Italian (it-IT) and Spanish (es-ES).
+(replace the xx, yy etc with language code)
+
+Rules:
+
+- Use the english version to generate the vocabulary
+
+- Generate the "vocabulary" array from meaningful words in the exercises only.
+  Do not include title, description or context to generate vocabulary.
+  Include nouns, verbs, adjectives. Omit articles and conjunctions unless they
+  are the focus of the lesson.
+
+- In the vocabulary, where a word has gendered forms (e.g. ami/amie in French,
+  amico/amica in Italian, or equivalent in any language), list BOTH full forms
+  (male first) separated by a comma.
+  Do NOT use "/" or abbreviations — entries are read aloud by a speech synthesiser.
+
+- Only output the vocabulary array
+
+Use this JSON format exactly (replace xx/yy/zz etc. with the actual language codes):
+Always use specific regional BCP-47 codes that include country subcodes (e.g., en-GB, es-ES, fr-FR) rather than generic language codes (e.g., en, es, fr).
+
+"vocabulary": [
+    {
+        "xx": "",
+        "yy": "",
+        "zz": ""
+    }
+]
+
+- Output only the raw JSON with no explanation or markdown fences.

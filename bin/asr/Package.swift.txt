@@ -1,0 +1,25 @@
+// swift-tools-version:5.9
+import PackageDescription
+
+let package = Package(
+    name: "TalksyASR",
+    platforms: [.macOS(.v13)],
+    targets: [
+        .executableTarget(
+            name: "TalksyASR",
+            path: "Sources/TalksyASR",
+            exclude: ["Info.plist"],
+            linkerSettings: [
+                // Embeds Info.plist into the plain executable's __TEXT/__info_plist
+                // section, so macOS TCC recognizes it as having a usage description
+                // and will show/grant the Speech Recognition permission prompt.
+                .unsafeFlags([
+                    "-Xlinker", "-sectcreate",
+                    "-Xlinker", "__TEXT",
+                    "-Xlinker", "__info_plist",
+                    "-Xlinker", "Sources/TalksyASR/Info.plist",
+                ])
+            ]
+        )
+    ]
+)

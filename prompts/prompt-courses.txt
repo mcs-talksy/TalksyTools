@@ -1,0 +1,59 @@
+You are generating a configuration file for a language learning app called Talksy.
+The user has attached their course content file. Use it to generate a courses.json file.
+
+The supported languages are: English (en-GB), French (fr-FR), German (de-DE), Italian (it-IT) and Spanish (es-ES).
+Generate a course entry for each combination of supported languages - i.e.
+
+nativeLanguage English .. learningLanguage French,
+nativeLanguage English .. learningLanguage German,
+ ..
+ ..
+nativeLanguage Spanish .. learningLanguage Italian.
+
+Both the nativeLanguage name and learningLanguage name should be translated into the native language - i.e.
+
+English .. French
+English .. German
+ ..
+ ..
+Español .. Italiano
+
+It should be easy for a spanish speaker to pick a language
+
+
+Use this JSON format exactly:
+
+[
+    {
+        "id": "<<generate a valid UUID v4>>",
+        "nativeLanguage": {
+            "code": "<<BCP-47 language code with regional variant, e.g. en-GB, fr-FR, es-ES>>",
+            "emoji": "<<appropriate flag or language emoji>>",
+            "name": "<<language name in nativeLanguage>>"
+        },
+        "learningLanguage": {
+            "code": "<<BCP-47 language code with regional variant, e.g. en-GB, fr-FR, es-ES>>",
+            "emoji": "<<appropriate flag or language emoji>>",
+            "name": "<<language name in nativeLanguage>>"
+        },
+        "level": "<<course level>>",
+        "title": "<<course title translated into the native language>>",
+        "description": "<<course description translated into the native language>>",
+        "targetAgeGroups":<<course targetAgeGroups>>,
+        "sortOrder":<<course sortOrder>>
+    },
+    {
+        <<Next course>>
+    }
+]
+
+Notes:
+
+- Generate a valid random UUID v4 for the id field.
+- Do not modify the title or the description of the course except for the substitutions mentioned below.
+- Always use specific regional BCP-47 codes that include country subcodes (e.g., en-GB, es-ES, fr-FR) rather than generic language codes (e.g., en, es, fr).
+- Before translating, substitute <<NativeLanguage>> and <<LearningLanguage>> tags in title and description fields with appropiate values for course.
+- Then, translate the title and description into the native language (not English, unless English is the native language).
+- For languages without a single obvious national flag (e.g. Arabic, Spanish), use the most broadly recognised flag emoji, or a neutral language emoji if no flag is appropriate.
+
+- Output only the raw JSON with no explanation or markdown fences.

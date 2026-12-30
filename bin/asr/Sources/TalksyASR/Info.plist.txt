@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>mcs.Talksy.TalksyASR</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleExecutable</key>
+    <string>TalksyASR</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Talksy's ASR test tool uses speech recognition to score generated pronunciation-test audio against target course text.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Not used for live capture — recognition runs against pre-generated audio files — but the Speech framework requires this key to be present.</string>
+</dict>
+</plist>

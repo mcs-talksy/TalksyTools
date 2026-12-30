@@ -1,0 +1,97 @@
+You are generating lesson files for a language learning app called Talksy.
+The user has attached their course content file. From it, generate one JSON block per lesson.
+
+The supported languages are: English (en-GB), French (fr-FR), German (de-DE), Italian (it-IT) and Spanish (es-ES).
+Always use specific regional BCP-47 codes that include country subcodes (e.g., en-GB, es-ES, fr-FR) rather than generic language codes (e.g., en, es, fr).
+(replace the xx, yy etc with regional language code)
+
+Each lesson begins with a title, a short description followed by a sequence of exercises.
+
+
+Rules:
+
+- Translate the title and description into supported languages
+
+- Do not modify or enhance the title and descriptions. Translated in to the equivalent in the learning language.
+
+- Where the exercise includes a ":",
+  then the text up to and including the ":" should translated into supported languages and be placed in the context field.
+  The text following ":" should be translated into supported languages and placed in the text field.
+
+- Otherwise the exercise should be translated into supported languages and placed in the "text" field.
+
+- Horizontal space is at a premium. Do not join exercises together even if they are from the same speaker.
+
+- If an exercise contains a number (either in digit form or in text form) generate and alternative entry in
+  altText using the opposite form. (Cannot predict what the dictation engine will generate) I.e.
+  If text says "I am twelve years old" then also generate an entry in the altText which reads "I am 12 years old".
+  Similary, if the text says "I am 12 years old" then also generate an entry in the altText which reads "I am twelve years old".
+  Do so in all supported languages.
+
+- When translating try and keep the spirit (emotion, attitude, fun) of the exercises.
+  Ensure that any colloquialisms, idiomatic phrases etc., are translated in to the equivalent in the learning language.
+  i.e. do not just do a word for word translations.
+
+- Generate a "vocabulary" array drawn from meaningful words in the exercises only.
+  Do not include title, description or context to generate vocabulary.
+  Include nouns, verbs, adjectives. Omit articles and conjunctions unless they
+  are the focus of the lesson.
+
+- In the vocabulary, where a word has gendered forms (e.g. ami/amie in French,
+  amico/amica in Italian, or equivalent in any language), list BOTH full forms
+  separated by a comma.
+  Do NOT use "/" or abbreviations — entries are read aloud by a speech synthesiser.
+
+- Output one JSON block per lesson, with the intended filename shown above it.
+
+Name files using a THREE-digit zero-padded prefix with no spaces, e.g.:
+  001.Greetings.json
+  002.AtTheCafe.json
+  003.Directions.json
+
+Use this JSON format exactly (replace xx/yy/zz etc. with the actual language codes):
+
+{
+    "title": {
+        "xx": "",
+        "yy": "",
+        "zz": ""
+    },
+    "description": {
+        "xx": "",
+        "yy": "",
+        "yy": ""
+    },
+    "exercises": [
+        {
+            "type": "practice",
+            "context": {
+                "xx": "",
+                "yy": "",
+                "zz": ""
+            },
+            "text": {
+                "xx": "",
+                "yy": "",
+                "zz": ""
+            },
+            "altText": {
+                "xx": "",
+                "yy": "",
+                "zz": ""
+            },
+            "options": []
+        }
+    ],
+    "vocabulary": [
+        {
+            "xx": "",
+            "yy": "",
+            "zz": ""
+        }
+    ]
+}
+
+NB: options, context and altText are optional.
+
+Output only the JSON blocks with a filename header above each one. No other explanation.

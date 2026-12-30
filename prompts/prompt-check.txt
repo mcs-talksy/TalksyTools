@@ -1,0 +1,33 @@
+
+
+Attached, the <language> translation of the English text.
+
+The format is
+    context:
+    text
+    altText
+    [options]
+
+context, altText and options are optional
+
+Could you do a deep check the translation please.
+
+The files should compared line by line.
+The translation should keep the spirit (emotion, attitude, fun) of the exercises.
+Ensure that any colloquialisms, idiomatic phrases etc., are translated in to the equivalent in the translated language.
+i.e. it's not intended to be a word for word translation.
+
+Note The "altText" (if present) is what the ASR actually generates.
+It's not shown to learners can but used to check exercises if the "text" match fails.
+e.g. in Italian, the iPhone ASR actually returns "Sei 78910" for "Six, seven, eight, nine, ten."
+
+There are obviously many ways to translate a piece of text.
+Do not recommend a change unless there is a real reason for doing so.
+Do not show anything for exercises which do not need changes.
+There is a lot of text to work through.
+
+Explanations etc. should be in English.
+
+Take your time.
+This is very important to get right.
+
