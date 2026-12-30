@@ -4,8 +4,6 @@
 
 *The procedures outlined in this document are not supported in any way. I assume anyone following these procedures has the ability to correct and update the included scripts, prompts and procedures as necessary.*
 
-*For reference, a full JSON course is included in the courses directory.*
-
 ## Assumptions:
 
 - Ability to transfer files from your phone to a Mac or PC and back again.
